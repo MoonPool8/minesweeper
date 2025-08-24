@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+     <title>MINESWEEPER</title>
+  </head>
+  <body>
+     <h1>Click the Button!</h1>
+  <button id="clickBtn">Click me!</button>
+  <p>Score: <span id="score">0</span></p>
+
+  <script>
+    let score = 0;
+    document.getElementById("clickBtn").onclick = function() {
+      score++;
+      document.getElementById("score").textContent = score;
+    };
+  </script>
+  </body>
+</html>
